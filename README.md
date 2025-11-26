@@ -1,50 +1,117 @@
-# Welcome to your Expo app 👋
+# Weather Lookup App - React Native Assignment
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple React Native weather app built with Expo that fetches and displays current weather information for any city using the OpenWeatherMap API.
 
-## Get started
+## Features
 
-1. Install dependencies
+- 🔍 Search weather by city name
+- 🌡️ Display current temperature and weather conditions
+- ⏳ Loading indicator while fetching data
+- ❌ Error handling for network failures and invalid cities
+- 📱 Clean and modern UI
 
+## Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+- Expo CLI (installed globally or via npx)
+- No API key required! This app uses Open-Meteo API (free, no registration needed)
+
+## Installation
+
+1. Clone the repository or navigate to the project directory:
+   ```bash
+   cd weather-app
+   ```
+
+2. Install dependencies:
    ```bash
    npm install
    ```
 
-2. Start the app
+3. That's it! No API key setup needed. The app uses Open-Meteo API which is free and requires no registration.
 
-   ```bash
-   npx expo start
-   ```
+## Running the App
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+### Start the Expo development server:
 ```bash
-npm run reset-project
+npm start
+# or
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Run on different platforms:
 
-## Learn more
+- **iOS Simulator**: Press `i` in the terminal or run `npm run ios`
+- **Android Emulator**: Press `a` in the terminal or run `npm run android`
+- **Web Browser**: Press `w` in the terminal or run `npm run web`
+- **Expo Go App**: Scan the QR code with Expo Go app on your device
 
-To learn more about developing your project with Expo, look at the following resources:
+## Project Structure
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```
+weather-app/
+├── src/
+│   ├── api/
+│   │   └── weather.js          # Weather API service
+│   └── screens/
+│       └── Home.js              # Main weather screen
+├── App.js                       # Root component
+├── package.json
+└── README.md
+```
 
-## Join the community
+## Dependencies
 
-Join our community of developers creating universal apps.
+- **expo**: ~54.0.25
+- **react**: 19.1.0
+- **react-native**: 0.81.5
+- **expo-status-bar**: ~3.0.8
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## How to Use
+
+1. Open the app
+2. Enter a city name in the input field (e.g., "London", "New York", "Tokyo")
+3. Tap the "Search" button or press Enter
+4. View the weather information including:
+   - City name and country
+   - Current temperature in Celsius
+   - Weather description
+   - Feels like temperature
+   - Humidity percentage
+   - Wind speed
+
+## API Information
+
+This app uses the Open-Meteo API (completely free, no API key required):
+- API Documentation: https://open-meteo.com/en/docs
+- Geocoding API: https://geocoding-api.open-meteo.com/v1/search
+- Weather API: https://api.open-meteo.com/v1/forecast
+- No registration or API key needed
+- Free for unlimited use
+
+## Troubleshooting
+
+### App won't start
+- Make sure all dependencies are installed: `npm install`
+- Check that Node.js version is 14 or higher
+
+### API errors
+- Ensure you have an active internet connection
+- Try again after a few seconds if the API is temporarily unavailable
+
+### City not found
+- Make sure the city name is spelled correctly
+- Try using the city name in English
+- Some cities may require country code (e.g., "London, UK")
+
+## Assignment Checklist
+
+✅ App fetches and shows weather for a valid city  
+✅ Handles loading states with activity indicator  
+✅ Handles error states with friendly error messages  
+✅ Clean folder structure as specified  
+✅ Uses fetch API for network requests  
+✅ Displays city name, temperature, and weather description  
+
+
